@@ -1,0 +1,6 @@
+{
+  "name": "AI Calisthenics",
+  "description": "AI-powered Calisthenics Coach, live camera body tracker, 1,000+ exercise library, skill roadmaps, and personal lifestyle tracker.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

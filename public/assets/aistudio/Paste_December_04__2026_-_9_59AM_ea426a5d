@@ -1,0 +1,743 @@
+PROJECT: COMPLETE AI CALISTHENICS COACH & PERSONAL LIFESTYLE TRACKER
+Develop a complete, professional, fully functional AI-powered Calisthenics Learning and Personal Lifestyle Tracking application.
+The application must act as a personal calisthenics teacher, AI fitness tutor, exercise library, live camera movement tracker, skill-learning assistant, sleep tracker, hydration tracker, nutrition assistant, meditation guide and study tracker.
+The application must support beginners, intermediate users and advanced users.
+It must support OFFLINE and ONLINE modes.
+IMPORTANT: This is not a boxing application. Its primary purpose is calisthenics and bodyweight exercise education.
+Do not create only a frontend design or demonstration. Build a real application with working features, proper data storage, actual camera tracking, animated demonstrations and Google account synchronization.
+TECHNOLOGY AND APPLICATION ARCHITECTURE
+Use Python as the primary programming language wherever practical.
+Recommended technology stack:
+Backend and Application Logic
+Python 3.
+FastAPI.
+SQLite for offline storage.
+PostgreSQL for cloud storage.
+Pydantic.
+Python-based exercise recommendation engine.
+Computer Vision
+MediaPipe Pose Landmarker.
+OpenCV.
+Real-time body landmark detection.
+Python-based movement analysis.
+Exercise-specific repetition detection.
+AI System
+AI API integration for personalized tutoring.
+Open-source AI models wherever practical.
+Rule-based exercise progression.
+AI-generated explanations and recommendations.
+Text-to-speech integration.
+Mobile Application
+Kivy or another suitable Python-compatible framework.
+Native Android integrations when required.
+Responsive interface.
+Optimized performance for low- and mid-range devices.
+Use the most reliable technology for each feature. Do not force Python into components where native implementation would provide substantially better performance.
+FIRST-TIME USER ONBOARDING
+When the application opens for the first time, show a welcome screen.
+Ask:
+What should we call you?
+Enter name or nickname.
+What is your current calisthenics level?
+Complete Beginner – Starting from zero.
+Beginner – Knows a few basic exercises.
+Intermediate – Can perform several bodyweight movements.
+Advanced – Has experience with challenging calisthenics skills.
+Ask about current abilities:
+Can you perform a push-up?
+Can you perform a squat?
+Can you perform a pull-up?
+Can you hold a plank?
+Have you practiced a handstand?
+Have you trained calisthenics before?
+Allow users to skip questions.
+Use their answers to create a personalized starting point.
+Never assume that selecting Advanced means the user has mastered every advanced movement.
+Allow users to update their level and abilities later.
+MAIN DASHBOARD
+Create a modern and professional dashboard.
+Display:
+Personalized welcome message.
+Current date and time.
+Current training day.
+30-day training calendar.
+Daily workout progress.
+Current skill progress.
+Sleep tracker.
+Water intake tracker.
+Diet suggestions.
+Study focus tracker.
+Meditation.
+Training statistics.
+Include a prominent START TODAY button.
+Use interactive cards, progress indicators, attractive icons and smooth animations.
+COMPLETE EXERCISE LIBRARY – 1,000+ EXERCISES AND EXPANDABLE
+THIS IS A VERY IMPORTANT REQUIREMENT.
+I want a massive exercise library.
+Do not restrict the application to 20, 50 or 100 predefined exercises.
+Build an expandable exercise database capable of containing 1,000+, 2,000+ or even more verified exercises, variations and progressions.
+The objective is to provide an extensive collection of calisthenics and related bodyweight training movements, covering as many recognized exercises as possible.
+Do not artificially duplicate exercises just to increase the exercise count.
+Organize the library into categories:
+A. Upper Body
+Chest exercises.
+Shoulder exercises.
+Front deltoid exercises.
+Side deltoid exercises.
+Rear deltoid exercises.
+Triceps exercises.
+Biceps exercises.
+Forearm exercises.
+Wrist strengthening exercises.
+Upper back exercises.
+Lat exercises.
+Trapezius exercises.
+B. Core and Abdominal Exercises
+Upper abdominal exercises.
+Lower abdominal exercises.
+Oblique exercises.
+Deep core stability exercises.
+Anti-rotation exercises.
+Hollow body variations.
+Hanging abdominal exercises.
+Static core holds.
+C. Lower Body
+Quadriceps exercises.
+Hamstring exercises.
+Glute exercises.
+Calf exercises.
+Hip exercises.
+Leg stability exercises.
+Single-leg exercises.
+Squat variations.
+Lunge variations.
+D. Calisthenics Skills
+Handstand.
+Handstand Push-up.
+Planche.
+Front Lever.
+Back Lever.
+Human Flag.
+Muscle-up.
+L-Sit.
+V-Sit.
+Dragon Flag.
+Pistol Squat.
+One-Arm Push-up.
+Other recognized calisthenics skills and progressions.
+E. Exercise Types
+Beginner exercises.
+Intermediate exercises.
+Advanced exercises.
+Static holds.
+Dynamic movements.
+Isometric exercises.
+Mobility exercises.
+Strength exercises.
+Balance exercises.
+Flexibility exercises.
+Coordination exercises.
+Rehabilitation-oriented low-intensity movements, with suitable safety guidance.
+F. Equipment-Based Exercises
+No-equipment exercises.
+Pull-up bar exercises.
+Resistance band exercises.
+Parallettes exercises.
+Gymnastic ring exercises.
+Dip bar exercises.
+Wall-supported exercises.
+Other common calisthenics equipment exercises.
+G. Warm-Up and Preparation Exercises
+Wrist preparation.
+Shoulder preparation.
+Elbow preparation.
+Neck mobility.
+Hip mobility.
+Knee preparation.
+Ankle mobility.
+Dynamic stretching.
+General body warm-ups.
+Exercise-specific warm-ups.
+Include suitable exercises for every major body region.
+Exercise database requirements
+Every exercise entry must contain:
+Exercise name.
+Category.
+Difficulty level.
+Targeted muscle groups.
+Required equipment.
+Starting position.
+Movement instructions.
+Breathing instructions.
+Animated demonstration.
+Voice narration.
+Common mistakes.
+Safety instructions.
+Suitable progressions.
+Easier alternatives.
+Prerequisite skills.
+Recommended sets and repetitions where appropriate.
+Provide search, category filters, difficulty filters, muscle-group filters and equipment filters.
+Allow users to search exercises by name or describe what they want to learn.
+IMPORTANT DATABASE RULE:
+Create a scalable exercise database with an initial target of 1,000+ distinct, verified exercise entries where reliable content is available.
+Continue expanding the database through structured imports and additional verified exercise content.
+Do not falsely claim that every exercise ever invented is included. The system must support adding new exercises without redesigning the application.
+Do not generate unsafe or fictional exercise instructions to fill the database.
+BEGINNER, INTERMEDIATE AND ADVANCED LEARNING SYSTEM
+Every exercise must have appropriate difficulty classifications.
+For example, push-up variations should have different progression levels.
+Beginner:
+Wall Push-ups.
+Incline Push-ups.
+Knee Push-ups.
+Assisted Squats.
+Bodyweight Squats.
+Glute Bridges.
+Wall Sit.
+Dead Bug.
+Bird Dog.
+Knee Plank.
+Basic Plank.
+Beginner Hollow Body Hold.
+Intermediate:
+Standard Push-ups.
+Diamond Push-ups.
+Pike Push-ups.
+Bulgarian Split Squats.
+Pull-ups.
+Chin-ups.
+Inverted Rows.
+Hanging Knee Raises.
+Side Plank.
+L-Sit Progressions.
+Advanced:
+Archer Push-ups.
+Pseudo Planche Push-ups.
+Handstand Progressions.
+Handstand Push-up Progressions.
+Muscle-up Progressions.
+Front Lever Progressions.
+Back Lever Progressions.
+Planche Progressions.
+Dragon Flag Progressions.
+Advanced Pistol Squat Variations.
+Do not show advanced exercises as recommended beginner workouts.
+However, allow beginners to request advanced skills and learn the necessary prerequisites.
+LIVE CAMERA BODY TRACKING – HIGHEST PRIORITY
+THIS FEATURE IS EXTREMELY IMPORTANT.
+The camera-based body tracking system must be a core feature of the application, not an optional decorative animation.
+The application must genuinely detect the user's body in real time through the camera.
+Use MediaPipe Pose Landmarker or an equivalent computer vision solution.
+Camera setup
+Before starting an exercise, request camera permission.
+Display:
+"SET UP YOUR CAMERA"
+Explain that the user should position the phone so the required body parts are visible.
+After camera positioning, show:
+"COMPLETE SETUP"
+Once pressed, activate live body tracking.
+Live skeleton overlay
+Show the live camera feed.
+Draw WHITE tracking lines over the user's detected body.
+The overlay should include:
+Head landmarks.
+Neck.
+Shoulders.
+Upper arms.
+Elbows.
+Wrists.
+Hands where supported.
+Chest and torso alignment.
+Hips.
+Thighs.
+Knees.
+Lower legs.
+Ankles.
+Feet where supported.
+Connect the detected body joints with smooth white lines.
+Use visible joint points.
+The lines must move naturally as the user moves.
+The tracking overlay must follow the user's actual body, not a fixed stickman placed on the screen.
+Use an appropriate pose skeleton and exercise-specific landmark visibility requirements.
+Real-time tracking requirements
+The system must continuously analyze:
+Body position.
+Joint positions.
+Movement direction.
+Joint angles.
+Exercise-specific body alignment.
+Repetition stages.
+Tracking confidence.
+Missing landmarks.
+Display feedback immediately when the user's positioning is incorrect.
+Missing body-part detection
+This feature is mandatory.
+The system must identify when important body parts are outside the camera frame or cannot be detected reliably.
+For example:
+If the leg is not visible:
+"I cannot see your leg. Please adjust your camera."
+If the hand is not visible:
+"I cannot see your hand. Please move your camera so your hand is visible."
+If the body is too close to the camera:
+"Move away from the camera."
+If the camera angle is unsuitable:
+"Please position your camera from the side."
+If the user's body is partially outside the frame:
+"Your full body is not visible. Please adjust your camera position."
+If lighting is insufficient:
+"Please improve the lighting so I can track your movements."
+If tracking is lost:
+"Body tracking lost. Please return to the camera frame."
+If the camera is positioned incorrectly:
+"Please place your camera at a suitable angle for this exercise."
+Use intelligent, exercise-specific instructions rather than showing the same message for every problem.
+The system must distinguish between:
+Body part genuinely outside the frame.
+Body part hidden behind another body part.
+Low lighting.
+Motion blur.
+Poor camera angle.
+Low detection confidence.
+Do not falsely report a missing body part when the detection confidence is simply uncertain.
+Exercise-specific camera positioning
+Different exercises require different camera angles.
+For example:
+Push-ups: Side view is useful for checking body alignment.
+Squats: Front or side view depending on the movement being analyzed.
+Pull-ups: A suitable angle showing the full body and bar.
+Handstand practice: A side view with the full body visible.
+Planks: Side view for body alignment.
+Before each exercise, display a camera-positioning guide.
+Show a sample stickman or diagram explaining where the camera should be positioned.
+Live exercise analysis
+Count repetitions using actual movement analysis.
+For example:
+Detect the starting position.
+Detect the movement phase.
+Detect the return phase.
+Count only a completed repetition.
+Display:
+Total repetitions.
+Correct repetitions.
+Incomplete repetitions.
+Set number.
+Rest timer.
+Tracking confidence.
+Real-time posture feedback.
+If the user performs an incomplete movement, do not count it as completed.
+Pause counting if tracking becomes unreliable.
+Allow manual repetition entry if the camera is unavailable.
+Privacy
+Process camera frames locally whenever possible.
+Never secretly record, upload or save camera footage.
+Only request camera permission when the user starts camera-dependent functionality.
+DYNAMIC ANIMATED STICKMAN TEACHER
+Create an animated human-like stickman system.
+The stickman must demonstrate exercises with actual movement animations.
+Do not use prerecorded videos as the main teaching method.
+Use procedural animation, skeletal animation or a suitable 2D/3D animation engine.
+Include:
+Starting position.
+Movement demonstration.
+Slow-motion.
+Normal-speed.
+Pause.
+Replay.
+Different viewing angles where available.
+Joint highlights.
+Correct body alignment.
+The animation system must support the entire exercise database and be expandable.
+VOICE NARRATOR
+Every exercise must include a speaker button.
+For example:
+DEAD BUG 🔊
+When pressed, explain:
+What Dead Bug means.
+Why it is performed.
+Starting position.
+How to perform it.
+Breathing.
+Common mistakes.
+Safety instructions.
+Provide the same narration system for every exercise.
+Use text-to-speech technology.
+Include:
+Play.
+Pause.
+Resume.
+Replay.
+Speech speed adjustment.
+Voice selection when available.
+Offline speech support.
+Synchronize the narration with the stickman demonstration when possible.
+PERSONALIZED SKILL UNLOCKING
+Create a dedicated feature:
+"UNLOCK A NEW SKILL"
+Users can request any skill.
+Examples:
+Handstand.
+Handstand Push-up.
+Muscle-up.
+Planche.
+Front Lever.
+Back Lever.
+Human Flag.
+L-Sit.
+V-Sit.
+Dragon Flag.
+Pistol Squat.
+One-Arm Push-up.
+Include a search box:
+"What skill do you want to learn?"
+Button:
+"UNLOCK THIS SKILL"
+After selection, analyze the user's current experience and abilities.
+Generate a personalized roadmap.
+For example, a beginner requesting a Handstand Push-up must first learn suitable wrist preparation, shoulder mobility, foundational strength, pike progressions and handstand preparation.
+Intermediate and advanced users should start from the appropriate stage according to their demonstrated abilities.
+Include:
+Skill progression.
+Prerequisites.
+Animated demonstrations.
+Narration.
+Camera assessment.
+Progress tracking.
+Safety instructions.
+Completion criteria.
+Allow multiple unlocked skills.
+AI PERSONAL TUTOR
+Integrate an AI-powered conversational tutor.
+Users should be able to ask questions such as:
+How do I learn my first pull-up?
+What is a Dead Bug?
+How can I improve my push-up technique?
+What should I learn before a handstand?
+Which exercise is suitable for my current level?
+The tutor should answer based on the exercise database and the user's learning history.
+Use AI for personalized explanations and recommendations.
+Use reliable rule-based logic for exercise prerequisites, movement thresholds and training safety.
+If an AI service is unavailable, basic tutoring should still work through locally stored lessons and explanations.
+30-DAY TRAINING CALENDAR
+Generate a personalized 30-day program.
+Use the real local device date and time.
+Example:
+If training starts on 4 December:
+4 December = Day 1.
+5 December = Day 2.
+6 December = Day 3.
+Previous dates must not be marked as completed.
+Display:
+Completed days.
+Today's day.
+Upcoming days.
+Rest days.
+Missed days.
+Never automatically mark workouts as complete.
+Allow users to pause and resume their training program.
+Generate the next program according to their progress.
+DAILY WORKOUT STARTING SYSTEM
+When the user presses START TODAY, show two choices.
+MEDITATION
+Offer 2–5 minutes of guided meditation.
+Include:
+Calm background sound.
+Breathing guidance.
+Timer.
+Play and pause.
+WARM-UP
+Provide a complete warm-up library.
+Include:
+Wrist Circles.
+Wrist Flexor Stretch.
+Wrist Extensor Stretch.
+Shoulder Rolls.
+Arm Circles.
+Arm Swings.
+Elbow Rotations.
+Gentle Neck Tilts.
+Gentle Neck Rotations.
+Torso Rotations.
+Standing Side Bends.
+Hip Circles.
+Leg Swings.
+Ankle Circles.
+Marching in Place.
+High Knees.
+Bodyweight Squats.
+Scapular Push-ups.
+Gentle Calf Raises.
+Dynamic Hamstring Movements.
+Gentle Quadriceps Mobility.
+Glute Activation.
+Shoulder Blade Movement Practice.
+Light Walking in Place.
+Create additional warm-up variations for different exercises and body regions.
+Adaptive warm-up system
+Do not give every user the same warm-up.
+A beginner must receive a suitable beginner-level routine.
+An intermediate user should receive an appropriate intermediate preparation routine.
+An advanced user should receive exercise-specific preparation.
+For example:
+Push-up day: wrist, shoulder and upper-body preparation.
+Pull-up day: shoulder, wrist and upper-back preparation.
+Leg day: hip, knee and ankle preparation.
+Handstand day: wrist, shoulder and balance preparation.
+Include animated demonstrations, voice instructions and appropriate durations.
+Do not force users to perform movements that are painful or unsuitable for their abilities.
+After warm-up or meditation, begin the actual workout.
+SLEEP TRACKER
+Include:
+Bedtime.
+Wake-up time.
+Total sleep duration.
+Daily records.
+Weekly statistics.
+Monthly calendar.
+Sleep quality notes.
+Optional reminders.
+Provide age-appropriate sleep guidance.
+WATER INTAKE TRACKER
+Include:
+Custom hydration goal.
+One-tap water entry.
+Custom quantity.
+Visual water bottle.
+Remaining quantity.
+Daily history.
+Weekly statistics.
+Monthly statistics.
+Optional reminders.
+Allow the user to adjust their goal.
+AI DIET CHART GENERATOR
+Create a diet suggestion system.
+Include:
+"SHUFFLE MY DIET"
+Generate a balanced daily meal chart containing:
+Breakfast.
+Morning snack.
+Lunch.
+Evening snack.
+Dinner.
+Show:
+Food name.
+Food image or illustration.
+Ingredients.
+Preparation instructions.
+Nutrition information when available.
+Include affordable Indian food options.
+Allow users to:
+Shuffle suggestions.
+Save meals.
+Replace individual meals.
+Select vegetarian or non-vegetarian preferences.
+Enter food allergies.
+Save daily meal charts.
+Focus on balanced nutrition, energy and recovery.
+Do not promote restrictive eating or unnecessary calorie targets.
+STUDY FOCUS TRACKER
+Create a separate study section.
+Include:
+Start Study.
+Pause.
+Resume.
+Stop.
+Daily study duration.
+Weekly statistics.
+Monthly history.
+Study session records.
+Include a customizable Pomodoro timer.
+Save records automatically.
+PROGRESS AND ANALYTICS
+Track:
+Completed workouts.
+Exercise repetitions.
+Sets.
+Training consistency.
+Skill progression.
+Sleep duration.
+Water intake.
+Study time.
+Meditation sessions.
+Rest days.
+Display daily, weekly and monthly graphs.
+Allow users to view their progress over time.
+Use encouraging messages without shaming users for missed days.
+GOOGLE AUTHENTICATION AND MULTI-DEVICE SYNCHRONIZATION
+This is mandatory.
+Display:
+"CONTINUE WITH GOOGLE"
+Use official Google OAuth authentication.
+After login, save the user's information securely.
+Implement cloud synchronization.
+Example:
+Device A:
+The user completes 10 workouts.
+Device B:
+The same user logs in using the same Google account.
+Device B must automatically receive the saved progress from Device A.
+If the user records another workout on Device B, Device A must also receive the updated progress.
+Synchronize:
+User profile.
+Training level.
+Workout history.
+Calendar.
+Skill progress.
+Sleep.
+Water.
+Diet preferences.
+Study records.
+App settings.
+Support offline changes and conflict-aware synchronization.
+Never overwrite newer progress with older information.
+OFFLINE AND ONLINE FUNCTIONALITY
+OFFLINE MODE
+Allow users to:
+Open saved lessons.
+View downloaded stickman animations.
+Listen to downloaded narration.
+Track workouts.
+Use supported camera tracking.
+Record sleep.
+Track water.
+Record study sessions.
+Access saved diet charts.
+View synchronized historical progress.
+ONLINE MODE
+Enable:
+Google login.
+Cloud synchronization.
+AI recommendations.
+Additional exercise content.
+Updated diet suggestions.
+Backups.
+Cross-device progress.
+Automatically synchronize pending changes when internet connectivity returns.
+Show:
+Online.
+Offline.
+Syncing.
+Sync Complete.
+NOTIFICATIONS
+Include optional reminders for:
+Workouts.
+Water intake.
+Sleep.
+Study.
+Meditation.
+Rest and recovery.
+Allow customization and disabling.
+APP DESIGN AND NAVIGATION
+Create a premium, modern fitness interface.
+Design requirements:
+Dark theme by default.
+Optional light theme.
+Smooth transitions.
+Modern typography.
+Attractive icons.
+Interactive cards.
+Animated stickman.
+Clean calendar.
+Live camera tracking interface.
+Responsive mobile design.
+Bottom navigation:
+Home.
+Learn.
+Workout.
+Progress.
+Profile.
+Place sleep, water, diet, study and meditation in appropriate dashboard sections.
+DEVELOPER CREDITS AND INSTAGRAM
+Add a dedicated About section.
+Display this exact text:
+DEVELOPED BY RAJ
+Below it, display the Instagram logo and username:
+ONLYBOUT.RAJ
+Make the logo and username clickable.
+Instagram profile:
+https://www.instagram.com/onlybout.raj/
+When tapped:
+Open the Instagram application if available.
+Otherwise open the profile in a browser.
+Do not change the spelling of the username.
+Show developer credits in the Profile/About section, application settings and an appropriate small footer.
+Do not place excessive branding on every screen.
+SECURITY AND RELIABILITY
+Secure Google authentication.
+Protect personal data.
+Process camera footage locally where possible.
+Request camera permission only when needed.
+Never secretly record users.
+Save progress automatically.
+Handle offline synchronization conflicts.
+Prevent duplicate workout records.
+Provide proper error handling.
+Support app restarts without losing data.
+Keep the application lightweight.
+FINAL NON-NEGOTIABLE REQUIREMENTS
+The following features are the highest priorities:
+PRIORITY 1: LIVE CAMERA BODY TRACKING
+The actual camera must capture the user in real time.
+White skeletal lines must appear over the detected body and follow actual movements.
+The system must identify missing body parts and provide clear voice or text instructions, such as:
+"I cannot see your leg."
+"Move away from the camera."
+"Please position your camera from the side."
+This must be genuine computer vision, not a decorative skeleton overlay.
+PRIORITY 2: MASSIVE EXERCISE DATABASE
+Build a scalable exercise library targeting 1,000+ verified exercise entries, including variations, warm-ups, mobility movements, progressions and skill training.
+PRIORITY 3: PERSONALIZED AI LEARNING
+Allow beginners, intermediate users and advanced users to request individual skills and receive personalized learning roadmaps.
+PRIORITY 4: GOOGLE AUTHENTICATION AND SYNCHRONIZATION
+The same Google account must synchronize progress across multiple devices.
+PRIORITY 5: COMPLETE LIFESTYLE TRACKING
+Workout, sleep, water, diet, meditation and study tracking must work.
+PRIORITY 6: PYTHON-BASED ARCHITECTURE
+Use Python as the primary application logic and backend language wherever practical.
+PRIORITY 7: DEVELOPER BRANDING
+Display DEVELOPED BY RAJ and the clickable Instagram profile ONLYBOUT.RAJ.
+FINAL OBJECTIVE
+Build a complete AI Calisthenics Coach that can teach an absolute beginner, guide an intermediate user and support advanced skill development.
+The application must have an extensive exercise database, intelligent progression, live camera tracking, white skeletal body overlays, dynamic stickman demonstrations, voice narration, daily tracking and reliable Google synchronization.
+Do not remove, silently skip or replace any mandatory feature with a fake demonstration.
+If a feature requires additional models, APIs, permissions, datasets or services, identify those requirements and implement the actual integration.
+Build and test the application systematically.
+DEVELOPED BY RAJ
+INSTAGRAM: ONLYBOUT.RAJ
+App logo given in the pic.. don't make the app logo by own..
+Add this feature to the Settings section:
+Narration Settings – Voice Type & Language
+Add a dedicated “Narration Voice & Language” setting where users can choose the language used for all exercise instructions, AI tutor voice responses, stickman animation explanations, and other in-app narrations.
+Available languages:
+English
+Hindi
+Bengali
+Other Indian languages that are supported by the installed voice/TTS system.
+Show each language as a selectable option. When a user selects a supported language, all narrations should use that language. Also provide available voice types (male/female, where supported), a voice preview button, and speech-speed controls.
+For languages that are not yet supported, display “Coming Soon” and do not allow selection.
+Save the user's language and voice preferences so they remain selected whenever the app is reopened.
+App language and voice preference will be different...
+file_0000000000d48210aa97bc7ba536ced3.png
+file_0000000000d48210aa97bc7ba536ced3.png
+Gemini 4 Hydrogen
+Ran for 16s
+
+Action history
+This environment builds native Android APKs directly. How should we implement the app stack for reliable camera tracking and Google sync?
+Native Kotlin, Jetpack Compose, MediaPipe, and Firebase
+Which dark-mode visual aesthetic best fits your app alongside the provided icon?
+Electric Cyan and Gold on Obsidian Dark
+How should the 1,000+ exercise library be populated on first install?
+Pre-bundle 1,000+ verified exercises offline in assets
+How should the AI Personal Tutor and Diet Chart Generator work when online vs offline?
+### Online AI Provider & Offline Training Downloads Add an AI API & Provider Settings section where users can enter their API key and select an AI router/provider, such as OpenRouter or other supported providers. Online AI features should work using the user's configured API key. The app must also continue supporting its preloaded offline lessons, exercises, animations, and narrations without requiring an API key. If a provider or its free plan becomes unavailable, display: “Sorry, this provider or its free plan is no longer available. Please choose another provider.” When a user selects a skill or training programme, provide a Download for Offline Use option. Download and save all required training content, including exercise instructions, animations, narration, and progress stages, so the user can continue learning without an internet connection. Add a Downloaded Training & Content Manager inside the Exercise Library or Settings. Show all downloaded skills and training programmes, with options to open, manage, or delete individual downloads. Deleting a download should remove its saved offline content without deleting the user's overall workout history or progress.
+Gemini 4 Hydrogen
+Ran for 1m 39s
+
+Action history
+The implementation plan for the AI Calisthenics Coach & Personal Lifestyle Tracker is ready for your review.
+Proceed with
+
+Implementation plan
+Gemini 4 Hydrogen
+Canceled
