@@ -1,0 +1,414 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Calisthenics user profile, level, abilities, XP/streaks, social links, and synced settings.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "shortUid": { "type": "string" },
+        "nickname": { "type": "string" },
+        "username": { "type": "string" },
+        "usernameLower": { "type": "string" },
+        "gender": { "type": "string" },
+        "level": { "type": "string" },
+        "onboardingDone": { "type": "boolean" },
+        "canPushUp": { "type": "boolean" },
+        "canSquat": { "type": "boolean" },
+        "canPullUp": { "type": "boolean" },
+        "canPlank": { "type": "boolean" },
+        "practicedHandstand": { "type": "boolean" },
+        "priorTraining": { "type": "boolean" },
+        "waterGoalMl": { "type": "integer" },
+        "dietPreference": { "type": "string" },
+        "allergies": { "type": "string" },
+        "narrationLang": { "type": "string" },
+        "narrationVoice": { "type": "string" },
+        "narrationSpeed": { "type": "number" },
+        "darkThemeEnabled": { "type": "boolean" },
+        "programStartDateIso": { "type": "string" },
+        "programPaused": { "type": "boolean" },
+        "xp": { "type": "integer" },
+        "weeklyXp": { "type": "integer" },
+        "streakDays": { "type": "integer" },
+        "adminRole": { "type": "boolean" },
+        "photoUrl": { "type": "string" },
+        "avatarId": { "type": "string" },
+        "instagramHandle": { "type": "string" },
+        "facebookHandle": { "type": "string" },
+        "unlockedSkillsCsv": { "type": "string" },
+        "equipmentCsv": { "type": "string" },
+        "weeklyScheduleJson": { "type": "string" },
+        "periodLastStartIso": { "type": "string" },
+        "cycleLengthDays": { "type": "integer" },
+        "periodLengthDays": { "type": "integer" },
+        "sosContactNumber": { "type": "string" },
+        "lastActiveEpochMs": { "type": "integer" },
+        "updatedAtClientMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "nickname", "level", "onboardingDone", "updatedAtClientMs", "createdAt", "updatedAt"]
+    },
+    "PublicProfile": {
+      "title": "PublicProfile",
+      "description": "Public competitive leaderboard profile, unlocked skills, XP, and optional socials.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "shortUid": { "type": "string" },
+        "nickname": { "type": "string" },
+        "username": { "type": "string" },
+        "usernameLower": { "type": "string" },
+        "gender": { "type": "string" },
+        "level": { "type": "string" },
+        "xp": { "type": "integer" },
+        "weeklyXp": { "type": "integer" },
+        "streakDays": { "type": "integer" },
+        "adminRole": { "type": "boolean" },
+        "banned": { "type": "boolean" },
+        "banReason": { "type": "string" },
+        "photoUrl": { "type": "string" },
+        "avatarId": { "type": "string" },
+        "unlockedSkillsCsv": { "type": "string" },
+        "instagramHandle": { "type": "string" },
+        "facebookHandle": { "type": "string" },
+        "updatedAtClientMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "shortUid", "nickname", "username", "usernameLower", "level", "xp", "weeklyXp", "streakDays", "updatedAtClientMs", "createdAt", "updatedAt"]
+    },
+    "AdminClaim": {
+      "title": "AdminClaim",
+      "description": "Permanent single-account binding for the RAJ02347 Admin username.",
+      "type": "object",
+      "properties": {
+        "adminUid": { "type": "string" },
+        "claimedUsername": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["adminUid", "claimedUsername", "createdAt"]
+    },
+    "BanRecord": {
+      "title": "BanRecord",
+      "description": "Admin-issued full-app suspension record for a user account.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "banned": { "type": "boolean" },
+        "reason": { "type": "string" },
+        "targetNickname": { "type": "string" },
+        "targetUsername": { "type": "string" },
+        "bannedByUid": { "type": "string" },
+        "updatedAtClientMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "banned", "reason", "bannedByUid", "updatedAtClientMs", "createdAt", "updatedAt"]
+    },
+    "BugReport": {
+      "title": "BugReport",
+      "description": "User-submitted bug report routed to the Admin Receive Bugs inbox.",
+      "type": "object",
+      "properties": {
+        "reporterUid": { "type": "string" },
+        "reporterName": { "type": "string" },
+        "reporterUsername": { "type": "string" },
+        "reporterShortUid": { "type": "string" },
+        "category": { "type": "string" },
+        "description": { "type": "string" },
+        "status": { "type": "string" },
+        "adminNote": { "type": "string" },
+        "updatedAtClientMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["reporterUid", "reporterName", "category", "description", "status", "updatedAtClientMs", "createdAt", "updatedAt"]
+    },
+    "UsernameClaim": {
+      "title": "UsernameClaim",
+      "description": "Unique global @username claim record preventing duplicates.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "username": { "type": "string" },
+        "shortUid": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "username", "shortUid", "createdAt", "updatedAt"]
+    },
+    "FriendRequest": {
+      "title": "FriendRequest",
+      "description": "Friend request or acceptance between two competitive athletes.",
+      "type": "object",
+      "properties": {
+        "fromUid": { "type": "string" },
+        "fromName": { "type": "string" },
+        "fromUsername": { "type": "string" },
+        "fromShortUid": { "type": "string" },
+        "fromPhotoUrl": { "type": "string" },
+        "toUid": { "type": "string" },
+        "toName": { "type": "string" },
+        "toUsername": { "type": "string" },
+        "toShortUid": { "type": "string" },
+        "status": { "type": "string" },
+        "note": { "type": "string" },
+        "updatedAtClientMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["fromUid", "fromName", "toUid", "status", "updatedAtClientMs", "createdAt", "updatedAt"]
+    },
+    "Follow": {
+      "title": "Follow",
+      "description": "Directional follower relationship between athletes.",
+      "type": "object",
+      "properties": {
+        "followerUid": { "type": "string" },
+        "followerName": { "type": "string" },
+        "followerUsername": { "type": "string" },
+        "targetUid": { "type": "string" },
+        "targetName": { "type": "string" },
+        "targetUsername": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["followerUid", "targetUid", "createdAt"]
+    },
+    "ChallengeRoom": {
+      "title": "ChallengeRoom",
+      "description": "Live multiplayer rep battle room for Quick Match or Friend Room Code.",
+      "type": "object",
+      "properties": {
+        "roomCode": { "type": "string" },
+        "hostUid": { "type": "string" },
+        "hostName": { "type": "string" },
+        "hostUsername": { "type": "string" },
+        "hostPhotoUrl": { "type": "string" },
+        "hostReps": { "type": "integer" },
+        "guestUid": { "type": "string" },
+        "guestName": { "type": "string" },
+        "guestUsername": { "type": "string" },
+        "guestPhotoUrl": { "type": "string" },
+        "guestReps": { "type": "integer" },
+        "tier": { "type": "string" },
+        "exerciseId": { "type": "string" },
+        "exerciseName": { "type": "string" },
+        "targetReps": { "type": "integer" },
+        "status": { "type": "string" },
+        "aiMatch": { "type": "boolean" },
+        "updatedAtClientMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["roomCode", "hostUid", "hostName", "tier", "exerciseId", "exerciseName", "targetReps", "status", "aiMatch", "updatedAtClientMs", "createdAt", "updatedAt"]
+    },
+    "WorkoutLog": {
+      "title": "WorkoutLog",
+      "description": "Completed exercise workout record with rep counts and camera verification status.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "dateIso": { "type": "string" },
+        "exerciseId": { "type": "string" },
+        "exerciseName": { "type": "string" },
+        "totalReps": { "type": "integer" },
+        "correctReps": { "type": "integer" },
+        "incompleteReps": { "type": "integer" },
+        "setsCompleted": { "type": "integer" },
+        "durationSeconds": { "type": "integer" },
+        "cameraVerified": { "type": "boolean" },
+        "updatedAtClientMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "dateIso", "exerciseId", "exerciseName", "totalReps", "correctReps", "setsCompleted", "updatedAtClientMs", "createdAt", "updatedAt"]
+    },
+    "SleepLog": {
+      "title": "SleepLog",
+      "description": "Daily sleep tracking record.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "dateIso": { "type": "string" },
+        "bedtimeLabel": { "type": "string" },
+        "wakeTimeLabel": { "type": "string" },
+        "durationMinutes": { "type": "integer" },
+        "qualityNote": { "type": "string" },
+        "updatedAtClientMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "dateIso", "bedtimeLabel", "wakeTimeLabel", "durationMinutes", "updatedAtClientMs", "createdAt", "updatedAt"]
+    },
+    "WaterLog": {
+      "title": "WaterLog",
+      "description": "Daily hydration intake record.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "dateIso": { "type": "string" },
+        "amountMl": { "type": "integer" },
+        "goalMl": { "type": "integer" },
+        "entriesCount": { "type": "integer" },
+        "updatedAtClientMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "dateIso", "amountMl", "goalMl", "entriesCount", "updatedAtClientMs", "createdAt", "updatedAt"]
+    },
+    "StudyLog": {
+      "title": "StudyLog",
+      "description": "Study focus Pomodoro session record.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "dateIso": { "type": "string" },
+        "durationSeconds": { "type": "integer" },
+        "mode": { "type": "string" },
+        "completedPomodoros": { "type": "integer" },
+        "updatedAtClientMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "dateIso", "durationSeconds", "mode", "completedPomodoros", "updatedAtClientMs", "createdAt", "updatedAt"]
+    },
+    "MeditationLog": {
+      "title": "MeditationLog",
+      "description": "Guided breathing meditation session record.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "dateIso": { "type": "string" },
+        "durationSeconds": { "type": "integer" },
+        "breathPattern": { "type": "string" },
+        "updatedAtClientMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "dateIso", "durationSeconds", "breathPattern", "updatedAtClientMs", "createdAt", "updatedAt"]
+    },
+    "SkillProgress": {
+      "title": "SkillProgress",
+      "description": "Unlocked calisthenics skill roadmap and stage progression.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "skillName": { "type": "string" },
+        "startStage": { "type": "string" },
+        "currentStageIndex": { "type": "integer" },
+        "totalStages": { "type": "integer" },
+        "stagesJson": { "type": "string" },
+        "completionPercent": { "type": "integer" },
+        "updatedAtClientMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "skillName", "currentStageIndex", "totalStages", "stagesJson", "completionPercent", "updatedAtClientMs", "createdAt", "updatedAt"]
+    },
+    "DietChart": {
+      "title": "DietChart",
+      "description": "Saved daily balanced meal plan.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "dateIso": { "type": "string" },
+        "preference": { "type": "string" },
+        "allergies": { "type": "string" },
+        "mealsJson": { "type": "string" },
+        "savedFlag": { "type": "boolean" },
+        "updatedAtClientMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "dateIso", "preference", "mealsJson", "savedFlag", "updatedAtClientMs", "createdAt", "updatedAt"]
+    },
+    "CalendarDay": {
+      "title": "CalendarDay",
+      "description": "30-day training program calendar day record.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "dateIso": { "type": "string" },
+        "dayNumber": { "type": "integer" },
+        "status": { "type": "string" },
+        "workoutSummary": { "type": "string" },
+        "updatedAtClientMs": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "dateIso", "dayNumber", "status", "updatedAtClientMs", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User profile, onboarding answers, XP, and synced preferences."
+    },
+    "/publicProfiles/{userId}": {
+      "schema": { "$ref": "#/entities/PublicProfile" },
+      "description": "Public competitive leaderboard entry, skills, and social links."
+    },
+    "/usernames/{usernameLower}": {
+      "schema": { "$ref": "#/entities/UsernameClaim" },
+      "description": "Unique @username reservation records."
+    },
+    "/adminClaim/{claimId}": {
+      "schema": { "$ref": "#/entities/AdminClaim" },
+      "description": "Permanent single-owner Admin RAJ02347 binding."
+    },
+    "/bannedUsers/{targetUid}": {
+      "schema": { "$ref": "#/entities/BanRecord" },
+      "description": "Admin-managed user suspension records."
+    },
+    "/bugReports/{reportId}": {
+      "schema": { "$ref": "#/entities/BugReport" },
+      "description": "Bug reports submitted by users and reviewed by Admin."
+    },
+    "/friendRequests/{requestId}": {
+      "schema": { "$ref": "#/entities/FriendRequest" },
+      "description": "Friend requests and invites between signed-in users."
+    },
+    "/follows/{followId}": {
+      "schema": { "$ref": "#/entities/Follow" },
+      "description": "Follower / Following graph links."
+    },
+    "/challengeRooms/{roomCode}": {
+      "schema": { "$ref": "#/entities/ChallengeRoom" },
+      "description": "Live multiplayer rep competition rooms."
+    },
+    "/users/{userId}/workouts/{workoutId}": {
+      "schema": { "$ref": "#/entities/WorkoutLog" },
+      "description": "User workout logs."
+    },
+    "/users/{userId}/sleepLogs/{sleepId}": {
+      "schema": { "$ref": "#/entities/SleepLog" },
+      "description": "User sleep records."
+    },
+    "/users/{userId}/waterLogs/{waterId}": {
+      "schema": { "$ref": "#/entities/WaterLog" },
+      "description": "User hydration records."
+    },
+    "/users/{userId}/studyLogs/{studyId}": {
+      "schema": { "$ref": "#/entities/StudyLog" },
+      "description": "User study focus records."
+    },
+    "/users/{userId}/meditationLogs/{meditationId}": {
+      "schema": { "$ref": "#/entities/MeditationLog" },
+      "description": "User meditation records."
+    },
+    "/users/{userId}/skills/{skillId}": {
+      "schema": { "$ref": "#/entities/SkillProgress" },
+      "description": "User unlocked skill roadmaps."
+    },
+    "/users/{userId}/dietCharts/{chartId}": {
+      "schema": { "$ref": "#/entities/DietChart" },
+      "description": "User saved daily diet charts."
+    },
+    "/users/{userId}/calendarDays/{dayId}": {
+      "schema": { "$ref": "#/entities/CalendarDay" },
+      "description": "User 30-day calendar progression records."
+    }
+  }
+}
